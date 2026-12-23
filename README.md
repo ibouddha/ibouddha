@@ -23,19 +23,6 @@ I build **full-stack web & mobile applications**, **REST APIs**, **data pipeline
 
 ---
 
-### Selected Projects
-
-| Project | Domain | Stack | Status |
-|---|---|---|---|
-| **SenCompta** | Mobile accounting & inventory app for neighborhood shops (FR / Wolof) | React Native / Expo, TypeScript, FastAPI, PostgreSQL, SQLAlchemy, Alembic, Docker | In progress *(private)* |
-| **NjangAI** | AI-assisted learning platform (diagnostic, learning paths, dashboard) | Django / DRF, JWT, React Native / Expo | In progress *(private)* |
-| **Friday AI / JARVIS** | Desktop AI assistant with permission-gated MVP core | Electron, React, Python, FastAPI, multi-provider LLMs | In progress *(private)* |
-| **Agent Bouddha (MCP Agent)** | Modular Python Gemini agent connectable to multiple MCP servers | Python, Gemini API, MCP | Prototype *(in progress)* |
-| **ELK Search Engine** | Search, log ingestion & visualization pipeline | Elasticsearch, Logstash, Kibana | Academic *(Sonatel Academy)* |
-| **Banking Reconciliation Platform** | Account justification & matching of unreconciled banking entries | Enterprise Web / SQL | Internship *(CBAO)* |
-
----
-
 ### Certifications
 
 - **Professional Data Developer Certificate** — Sonatel Academy (2024)
