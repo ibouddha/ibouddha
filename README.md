@@ -3,12 +3,12 @@
 **Software Engineer & AI/Data Developer** based in **Dakar, Senegal** (UTC/GMT).  
 MSc in Software Engineering & Information Systems (ESP Dakar) • Certified Data Developer (Sonatel Academy).
 
-I build **full-stack web & mobile applications**, **REST APIs**, **data pipelines**, and **AI agents / RAG workflows** — with experience across **fintech, banking, telecoms, and EdTech**.
+I build **full-stack web & mobile applications**, **REST APIs**, **data pipelines**, and **AI agents / RAG workflows** with experience across **fintech, banking, telecoms, and EdTech**.
 
-- 🔭 Currently: **Full Stack Developer** at **INENI Africa**
-- 💼 Previous: **Groupe Sonatel**, **UNCHK / ForceN** (PHP & SE mentor), **DataBeez**, **Livelearn.nl** (remote, NL), **CBAO** (banking)
-- 🌍 Languages: **French** (native) • **English** (fluent) • **Wolof** (native)
-- 📫 LinkedIn: [linkedin.com/in/ibrahima-faye-10a731125](https://linkedin.com/in/ibrahima-faye-10a731125)
+-  Currently: **Full Stack Developer** at **INENI Africa**
+-  Previous: **Groupe Sonatel**, **UNCHK / ForceN** (PHP & SE mentor), **DataBeez**, **Livelearn.nl** (remote, NL), **CBAO** (banking)
+-  Languages: **French** (native) • **English** (fluent) • **Wolof** (native)
+-  LinkedIn: [linkedin.com/in/ibrahima-faye-10a731125](https://linkedin.com/in/ibrahima-faye-10a731125)
 
 ---
 
